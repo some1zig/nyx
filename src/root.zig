@@ -2,7 +2,7 @@
 //! (the files in /dev/__properties__/ other than property_info).
 //! Zig, no libc. Faster, lighter, more portable than getprop.
 
-const vxrt = @import("vxrt.zig");
+const vxrt = @import("vxrt");
 const propInfo = @import("propInfo.zig");
 const propArea = @import("propArea.zig");
 
