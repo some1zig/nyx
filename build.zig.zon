@@ -9,5 +9,5 @@
     },
     .fingerprint = 0x1d2b048957b8ec85,
     .minimum_zig_version = "0.17.0",
-    .paths = .{ "build.zig", "build.zig.zon", "main.zig", "propInfo.zig", "propArea.zig", "vxrt.zig" },
+    .paths = .{ "build.zig", "build.zig.zon", "src" },
 }
